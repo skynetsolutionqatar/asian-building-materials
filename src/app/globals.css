@@ -1,0 +1,187 @@
+@import "tailwindcss";
+
+/* Design tokens — Asian Building Materials v3 (see DESIGN.md §3–5). */
+@theme {
+  /* Reset Tailwind's default palette so only brand colours exist. */
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --color-surface: #ffffff;
+  --color-surface-alt: #f6f5f4;
+  --color-surface-tint: #fdf3ea;
+  --color-surface-brand: #f37f39;
+  --color-surface-deep: #231f20;
+  --color-surface-deep-2: #2e2a2b;
+  --color-line: #ebe8e6;
+  --color-line-soft: #efece9;
+  --color-line-inverse: #433d3e;
+  --color-line-deep: #3a3536;
+  --color-ink: #231f20;
+  --color-ink-muted: #5e6064;
+  --color-brand: #f37f39;
+  --color-brand-text: #b8520e;
+  --color-brand-text-hover: #8f3f0a;
+  --color-brand-text-inverse: #f9a774;
+  --color-brand-strong: #d96a26;
+  --color-brand-ring: #fde3cf;
+  --color-action: #231f20;
+  --color-on-action: #ffffff;
+  --color-on-brand: #231f20;
+  --color-on-brand-muted: #4a3426;
+  --color-on-deep: #ffffff;
+  --color-on-deep-muted: #b9b4b1;
+  --color-on-deep-subtle: #8f8a87;
+  --color-on-photo: #e9e5e2;
+  --color-timeline: #dcd7d3;
+  --color-placeholder: #e7e3e0;
+  --color-placeholder-ink: #4f4a48;
+  --color-placeholder-deep: #3a3536;
+
+  /* Radius (design system v4) */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-panel: 14px;
+  --radius-lg: 20px;
+  --radius-eyebrow: 61px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-card: 0 10px 30px rgb(35 31 32 / 0.08);
+
+  /* Type scale — design system v4 / Homepage V1 (jaabservices.com scale).
+     Normal tracking everywhere; display sizes are fluid as in the artboard. */
+  --text-display-hero: clamp(38px, 4.4vw, 54px); /* 54/61 700 */
+  --text-display-hero--line-height: 1.13;
+  --text-display-hero--font-weight: 700;
+  --text-statement: clamp(30px, 3.6vw, 50px); /* 50/63.5 400 */
+  --text-statement--line-height: 1.27;
+  --text-statement--font-weight: 400;
+  --text-display-l: clamp(34px, 4vw, 48px); /* 48/55 500 */
+  --text-display-l--line-height: 1.15;
+  --text-display-l--font-weight: 500;
+  --text-display-m: clamp(32px, 3.6vw, 46px); /* 46/53 500 */
+  --text-display-m--line-height: 1.15;
+  --text-display-m--font-weight: 500;
+  --text-stat: 55px; /* 55/66 500 */
+  --text-stat--line-height: 1.2;
+  --text-stat--font-weight: 500;
+  --text-heading-l: 32px; /* 32/38 500 */
+  --text-heading-l--line-height: 1.2;
+  --text-heading: 24px; /* 24/29 500 */
+  --text-heading--line-height: 1.2;
+  --text-index: 24px; /* 24/39 500 */
+  --text-index--line-height: 1.62;
+  --text-title: 20px; /* 20/32 500 */
+  --text-title--line-height: 1.62;
+  --text-lead: 18px; /* 18/29 400 */
+  --text-lead--line-height: 1.62;
+  --text-accordion: 18px; /* 18/22 500 (also footer headings, 600) */
+  --text-accordion--line-height: 1.2;
+  --text-nav: 16px; /* 16/24 500 — nav, buttons, eyebrows */
+  --text-nav--line-height: 1.5;
+  --text-body: 16px; /* 16/26 400 */
+  --text-body--line-height: 1.62;
+  --text-ui: 15px; /* why-us lead, contact rows, form fields */
+  --text-ui--line-height: 1.62;
+  --text-label: 14px; /* stat labels, project tags, micro labels */
+  --text-label--line-height: 20px;
+  --text-caption: 13px; /* form labels, hints, legal line */
+  --text-caption--line-height: 20px;
+  --text-micro: 12px; /* placeholder captions */
+  --text-micro--line-height: 16px;
+
+  /* Motion */
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@theme inline {
+  --font-sans: "Creato Display", var(--font-onest), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-arabic: var(--font-plex-arabic), Tahoma, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-surface text-ink font-sans text-body antialiased;
+  }
+  /* Anchor targets land below the sticky header (no-JS fallback; Lenis uses its own offset). */
+  [id] {
+    scroll-margin-top: 88px;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 3px;
+  }
+  summary {
+    list-style: none;
+    cursor: pointer;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  ::selection {
+    background: var(--color-brand);
+    color: var(--color-on-brand);
+  }
+}
+
+/* 1200px content container, 32px gutter (20px on small screens). */
+@utility wrap {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 20px;
+  @media (width >= 640px) {
+    padding-inline: 32px;
+  }
+}
+
+/* Standard section padding: 80px (72px on small screens). */
+@utility section-pad {
+  padding-block: 72px;
+  @media (width >= 640px) {
+    padding-block: 80px;
+  }
+}
+
+/* Striped photo placeholder (until real photography arrives). */
+@utility ph {
+  background-color: var(--color-placeholder);
+  background-image: repeating-linear-gradient(135deg, rgb(35 31 32 / 0.05) 0 1px, transparent 1px 14px);
+  color: var(--color-placeholder-ink);
+}
+@utility ph-deep {
+  background-color: var(--color-placeholder-deep);
+  background-image: repeating-linear-gradient(135deg, rgb(255 255 255 / 0.05) 0 1px, transparent 1px 14px);
+  color: var(--color-on-deep-muted);
+}
+
+/* Diagonal cut on the bottom-right corner of supply-card images. */
+@utility clip-diagonal {
+  clip-path: polygon(0 0, 100% 0, 100% 72%, 72% 100%, 0 100%);
+}
+
+/* Lenis recommended styles. */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
