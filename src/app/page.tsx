@@ -1,4 +1,3 @@
-import { TopStrip } from "@/components/sections/TopStrip";
 import { Header } from "@/components/sections/Header";
 import { Hero } from "@/components/sections/Hero";
 import { About } from "@/components/sections/About";
@@ -47,9 +46,7 @@ export default function Home() {
       >
         Skip to content
       </a>
-      <div id="top">
-        <TopStrip />
-      </div>
+      <div id="top" />
       <Header />
       <main id="main">
         <Hero />

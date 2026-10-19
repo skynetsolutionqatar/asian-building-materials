@@ -1,6 +1,5 @@
 import { delivery } from "@/content/home";
 import { Icon } from "@/components/icons";
-import { Placeholder } from "@/components/ui/Placeholder";
 import { SplitHeader } from "@/components/ui/SectionHeader";
 import { Reveal } from "@/components/motion/Reveal";
 import { cn } from "@/lib/cn";
@@ -8,7 +7,7 @@ import { cn } from "@/lib/cn";
 export function Delivery() {
   return (
     <section aria-label={delivery.eyebrow} className="overflow-hidden bg-surface-deep text-on-deep">
-      <div className="wrap flex flex-col gap-14 pt-[72px] pb-12 sm:pt-24">
+      <div className="wrap flex flex-col gap-14 py-[72px] sm:py-24">
         <SplitHeader
           eyebrow={delivery.eyebrow}
           tone="inverse"
@@ -31,15 +30,6 @@ export function Delivery() {
           ))}
         </Reveal>
       </div>
-      <Reveal mode="self" y={0}>
-        <Placeholder
-          tone="deep"
-          center
-          label={delivery.image.label}
-          caption={delivery.image.caption}
-          className="h-[240px] border-t border-line-inverse sm:h-[360px]"
-        />
-      </Reveal>
     </section>
   );
 }

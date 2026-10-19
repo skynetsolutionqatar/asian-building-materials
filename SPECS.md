@@ -34,9 +34,9 @@ IDs are anchor targets for the nav.
 
 | # | Section (id) | Requirements |
 | --- | --- | --- |
-| 1 | Top strip | Address + opening hours; `tel:` phone link; `mailto:` email link |
-| 2 | Header | Logo links to `/`; nav: Home, About us (`#about`), Products (`#products`), Brands (`#brands`), Wholesale & projects (`#supply`), Projects (`#projects`), Contact us (`#contact`); CTA "Get a price quote" → `#quote`. Sticky; shadow after scrolling. Below 1180px a menu button opens an accessible drawer (focus trap, Esc closes, body scroll locked via Lenis `stop()`) |
-| 3 | Hero | 3 slides, crossfade every 6s, pause on hover/focus and when the tab is hidden; bars are buttons (`aria-label="Show slide n"`, `aria-current`); CTAs "Browse products" → `#products`, "Request a price list" → `#quote`. One `<h1>` on the page |
+| 1 | Header info row | Part of the header, over the hero: address + opening hours left, `mailto:` email right. Hidden below 768px and once the page scrolls |
+| 2 | Header | Fixed, transparent over the hero; turns charcoal with a shadow after scrolling. Logo links to `#top`; pill nav: Home, About us (`#about`), Products (`#products`), Brands (`#brands`), Wholesale (`#supply`), Contact (`#contact`), active pill follows the section in view; "Call sales" `tel:` link; CTA "Get a quote" → `#quote`. Below 1180px a menu button opens an accessible drawer (focus trap, Esc closes, body scroll locked via Lenis `stop()`) |
+| 3 | Hero | 3 slides, crossfade every 4s, pause on hover/focus and when the tab is hidden; bars are buttons (`aria-label="Show slide n"`, `aria-current`); CTAs "Browse products" → `#products`, "Request a price list" → `#quote`. One `<h1>` on the page |
 | 4 | Who we are (`about`) | Statement + paragraph + "Read our profile" (href placeholder `#`); 4 stats on the curved timeline |
 | 5 | Core product lines (`products`) | 3 product cards (Cement & Concrete, Steel & Metal, Waterproofing & Chemicals); horizontal scroll-snap track; prev/next buttons scroll one card and disable at the ends; progress pill reflects position. Ready for more than 3 cards |
 | 6 | What we trade | 9 category cards (Blocks, Tiles, Paints, Gypsum, Plumbing, Electrical, Hardware, Insulation, Safety); "Download product catalogue (PDF)" (href placeholder) |

@@ -10,7 +10,7 @@ import { RichText } from "@/components/ui/SectionHeader";
 import { gsap, MOTION_OK, useGSAP } from "@/lib/gsap";
 import { cn } from "@/lib/cn";
 
-const SLIDE_SECONDS = 6;
+const SLIDE_SECONDS = 4;
 
 export function Hero() {
   const root = useRef<HTMLElement>(null);
@@ -131,7 +131,7 @@ export function Hero() {
 
       <div
         ref={content}
-        className="wrap relative flex min-h-[560px] flex-col justify-center gap-6 pt-28 pb-24 sm:min-h-[620px] sm:pt-[140px]"
+        className="wrap relative flex min-h-[600px] flex-col justify-center gap-6 pt-[132px] pb-24 sm:min-h-[660px] sm:pt-[180px]"
       >
         <div data-hero-item>
           <Eyebrow tone="photo">{hero.eyebrow}</Eyebrow>

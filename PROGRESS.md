@@ -48,6 +48,14 @@ Update this at the end of every work session: move items, add the date, note dec
 
 - [x] Synced to design system **v4** + updated V1 artboard: Creato Display stack (Onest stand-in, now incl. 700), Jaab type scale with no letter-spacing, 1200px container, 80px sections, 16px card radius, 50px buttons, new eyebrow spec, outlined accent eyebrows, white 18px footer headings
 
+- [x] Header redesigned to the V1 "modern" header: transparent overlay on the hero with an info row (address, hours, email) and a glass pill nav, white logo, "Call sales" phone block, orange pill "Get a quote". Turns charcoal and drops the info row after scrolling; active pill follows the section in view. `TopStrip` removed (merged into `Header`). Nav now 6 links per the artboard ("Projects" dropped, "Wholesale", "Contact")
+
+- [x] Satellite photo strip removed from "Collect or deliver" at the client's request. `public/satellite.jpg` and `delivery.image` are kept in case it comes back
+
+- [x] Projects cards use photos from `public/projects/` (1 commercial tower, 2 houses, 3 villa compound, 4 office fit-out). Project names and materials are still placeholders
+
+- [x] "Our customers" shows 6 **dummy, fictional** customer logos (`public/clients/*.svg`) — replace with real customer logos (with permission) before launch
+
 ## Next
 
 - [ ] Visual review in a browser vs the V1 artboard at 1440 / 1024 / 768 / 375
@@ -60,6 +68,7 @@ Update this at the end of every work session: move items, add the date, note dec
 - Product carousel prev/next + progress pill only appear when cards overflow (mobile/tablet, or more than 3 product lines). With 3 cards on desktop there is nothing to scroll, so they are hidden.
 - Header "العربية" link omitted (English-only decision).
 - Header nav collapses to a drawer below 1180px (artboard wraps the nav onto a second row).
+- Artboard header is absolute over the hero only; ours is fixed and turns charcoal on scroll so navigation stays readable over white sections. Info row hidden below 768px.
 
 ## Open questions for the client
 

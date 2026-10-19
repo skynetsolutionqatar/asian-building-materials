@@ -17,10 +17,10 @@ export function Clients() {
         <Reveal
           stagger={0.05}
           y={16}
-          className="grid flex-[2_1_560px] grid-cols-2 gap-3 sm:grid-cols-[repeat(auto-fit,minmax(150px,1fr))]"
+          className="grid flex-[2_1_560px] grid-cols-2 gap-3 sm:grid-cols-3"
         >
-          {clients.items.map((c, i) => (
-            <LogoTile key={i} name={c} size="md" />
+          {clients.items.map((c) => (
+            <LogoTile key={c.name} name={c.name} logo={c.logo} size="md" />
           ))}
         </Reveal>
       </div>

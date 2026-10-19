@@ -22,7 +22,7 @@ Asian Building Materials Co. W.L.L supplies contractors, developers, traders and
 | `surface-alt` | #F6F5F4 | `bg-surface-alt` | Warm-grey cards, Why-us band |
 | `surface-tint` | #FDF3EA | `bg-surface-tint` | FAQ band, icon chips, tint eyebrows |
 | `surface-brand` | #F37F39 | `bg-surface-brand` | Orange section fill (one band per page) + CTA tiles. Text on it is charcoal |
-| `surface-deep` | #231F20 | `bg-surface-deep` | Charcoal: feature sections, panels, footer, top strip |
+| `surface-deep` | #231F20 | `bg-surface-deep` | Charcoal: feature sections, panels, footer, scrolled header |
 | `surface-deep-2` | #2E2A2B | `bg-surface-deep-2` | Cards on charcoal or on orange; form fields on charcoal |
 | `line` | #EBE8E6 | `border-line` | Hairlines on light (V1 cards also use #EFECE9 → `line-soft`) |
 | `line-inverse` | #433D3E | `border-line-inverse` | Hairlines, tab rules, field borders on charcoal |
@@ -37,6 +37,7 @@ Asian Building Materials Co. W.L.L supplies contractors, developers, traders and
 | `on-brand-muted` | #4A3426 | `text-on-brand-muted` | Secondary text on orange (5.3:1) |
 | `on-deep` | #FFFFFF | `text-on-deep` | Primary text on charcoal |
 | `on-deep-muted` | #B9B4B1 | `text-on-deep-muted` | Secondary text on charcoal (8:1) |
+| `on-deep-soft` | #D9D4D1 | `text-on-deep-soft` | Header info row text over the hero photo |
 | `on-deep-subtle` | #8F8A87 | `text-on-deep-subtle` | Footer column heads, placeholders, legal line (V1 extra) |
 | `line-deep` | #3A3536 | `border-line-deep` | Footer dividers (V1 extra) |
 | `brand-ring` | #FDE3CF | — | Halo around timeline dots (V1 extra) |
@@ -122,8 +123,8 @@ Body text stays `ink-muted` #5E6064 (Jaab's #868686 fails contrast on white).
 
 | # | Section | Ground | Layout |
 | --- | --- | --- | --- |
-| 1 | Top strip | `surface-deep`, 13px `on-deep-muted` | 9px vertical padding; address + hours left, phone + email right; wraps on mobile |
-| 2 | Header | White, bottom 1px `line-soft` | Logo 44px high · nav 15px/500 gap 26px (active `brand-text`) · "العربية" link hidden for now · primary "Get a price quote" with arrow. Below 1180px: nav collapses to a menu button + drawer |
+| 1 | Header info row | Transparent over the hero, bottom 1px `white/12` | 1320px container, 12px vertical padding, 14px `on-deep-soft`; pin + clock icons (15px, `brand`, stroke 2) with address and hours left, mail icon + email right. Hidden below 768px; collapses (grid rows 1fr → 0fr) once scrolled |
+| 2 | Header | Fixed, transparent over the hero → `surface-deep/95` + blur + `shadow-card` once scrolled | White logo 46px · glass pill nav (`white/8` fill, `white/16` border, 10px blur, 6px padding; links 8px 18px pill, active = white pill with `ink` text, hover `white/12`) · "Call sales" block: 42px outlined round phone icon + 13px muted label over 16px/500 number (label hidden below 1320px) · `brand` pill "Get a quote" with arrow. "العربية" link hidden for now. Below 1180px: nav collapses to a round menu button + drawer |
 | 3 | Hero | Photo + 58% charcoal overlay, white text | min-height 620px, padding 140px top / 96px bottom; inverse eyebrow "Building materials trading · Doha, Qatar"; H1 with the second clause in `brand`; intro 17px `#E9E5E2` max 540px; inverse button + ghost-inverse button; 3 slide bars (36×3px, active orange) bottom-right |
 | 4 | Who we are | White | Two columns: eyebrow (flex 1, min 260px) / statement + 14px paragraph + primary button (flex 999, min 600px). Then the stats timeline (curve + 4 stats), 72px below |
 | 5 | Core product lines | `surface-deep` + faded arch top-right | Split header (eyebrow + H2 left, 14px muted paragraph right, 380px) · 3 ProductCards · right-aligned progress pill (120×34, orange 40px bar) + prev (deep-2) / next (orange) round buttons |
@@ -131,7 +132,7 @@ Body text stays `ink-muted` #5E6064 (Jaab's #868686 fails contrast on white).
 | 7 | How we supply | `surface-brand` + 2 circles | 96px padding; left column (min 320px): on-brand eyebrow, H2, `on-brand-muted` text, primary button; right (flex 2, min 640px): 3 SupplyCards, gap 14px |
 | 8 | Brands we trade | White | Centred tint eyebrow + H2 + lead · 12 LogoTiles (96px) |
 | 9 | Our commitments | White, panel `surface-deep` radius `lg` padding 16px | Left: micro label, H2 "Our **pledge** as your trading partner", muted text, tablist (16px, active orange with 2px underline, rule `line-inverse`). Right: orange tab panel radius 14px padding 28px: H3 24px, muted text, zig-zag, body, primary "Learn more". Section has no top padding |
-| 10 | Collect or deliver | `surface-deep` | Split header with "Qatar" in orange · 3 FeatureColumns · full-width 360px dark placeholder (satellite view at night) with a top `line-inverse` border |
+| 10 | Collect or deliver | `surface-deep` | Split header with "Qatar" in orange · 3 FeatureColumns · (satellite image strip removed for now) |
 | 11 | Projects supplied | White | Split header: eyebrow + H2 / secondary "View all projects" · 4 project cards: 300px image radius `md`, 12px `brand-text` tag, 19px name |
 | 12 | Why buy from us | `surface-alt` | Left (min 360px): eyebrow, H2, lead 15px, primary "Open a trade account"; right (flex 1.4): 4 WhyCards 2×2 |
 | 13 | Our customers | White | Left: eyebrow + H2 (28–36px); right (flex 2): 6 client LogoTiles (80px) |
@@ -150,11 +151,11 @@ Principle: motion confirms structure; it never decorates. Everything respects `p
 | Section headers | Eyebrow → headline → paragraph fade + rise (y 24 → 0) | 0.8s `power3.out`, stagger 0.1, start `top 85%`, once |
 | Card grids | Cards fade + rise | 0.7s `power3.out`, stagger 0.08 |
 | Hero | Load sequence: eyebrow, H1, intro, buttons; background scales 1.08 → 1 | 0.9s, stagger 0.12; bg 1.6s `power2.out` |
-| Hero slider | Crossfade between slides, active bar fills orange left → right over the interval | 6s per slide, 1s fade; pause on hover/focus |
+| Hero slider | Crossfade between slides, active bar fills orange left → right over the interval | 4s per slide, 1s fade; pause on hover/focus |
 | Hero on scroll | Content drifts up (yPercent -10) and fades slightly; bg parallax yPercent 12 | scrub |
 | About timeline | Curve draws (stroke-dashoffset), dots scale in, numbers count up (only real numbers) | 1.4s `power2.inOut`, dots stagger 0.15 |
 | Arch / circles | Slow parallax (yPercent ±10–15) | scrub |
-| Header | Gains `shadow-card` once scrolled past the top strip | 0.2s CSS |
+| Header | Turns charcoal, gains `shadow-card` and drops the info row once scrolled 40px | 0.3s CSS |
 | Commitments tabs | Panel content crossfade + 12px rise | 0.4s `power2.out` |
 | FAQ | Answer height + opacity tween on toggle; chevron rotates (CSS) | 0.35s `power2.out` |
 | Hovers | CSS only: 150ms colour/border/shadow; round arrow buttons nudge 2px | 150ms |

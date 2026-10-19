@@ -32,6 +32,7 @@
   --color-on-brand-muted: #4a3426;
   --color-on-deep: #ffffff;
   --color-on-deep-muted: #b9b4b1;
+  --color-on-deep-soft: #d9d4d1;
   --color-on-deep-subtle: #8f8a87;
   --color-on-photo: #e9e5e2;
   --color-timeline: #dcd7d3;
@@ -110,7 +111,7 @@
   }
   /* Anchor targets land below the sticky header (no-JS fallback; Lenis uses its own offset). */
   [id] {
-    scroll-margin-top: 88px;
+    scroll-margin-top: 84px;
   }
   :focus-visible {
     outline: 2px solid var(--color-brand);

@@ -12,8 +12,8 @@ function subscribe(onChange: () => void) {
   return () => mq.removeEventListener("change", onChange);
 }
 
-/** Header height used as the anchor-scroll offset. */
-export const HEADER_OFFSET = 88;
+/** Height of the compact (scrolled) fixed header, used as the anchor-scroll offset. */
+export const HEADER_OFFSET = 84;
 
 /** Keeps ScrollTrigger in step with Lenis. Must render inside <ReactLenis>. */
 function ScrollTriggerSync() {

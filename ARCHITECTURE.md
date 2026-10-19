@@ -39,7 +39,7 @@ How the Asian Building Materials site is put together. What to build is in `SPEC
    │  ├─ ui/                 Button, Eyebrow, Placeholder, RoundButton/RoundChip, Logo,
    │  │                      CategoryCard, LogoTile, SectionHeader (Split/Center/RichText)
    │  ├─ icons.tsx           line icons copied from the V1 artboard
-   │  └─ sections/           TopStrip, Header (client, <dialog> drawer), Hero (client), About,
+   │  └─ sections/           Header (client: info row + pill nav, <dialog> drawer), Hero (client), About,
    │                         AboutTimeline (client), CoreProducts (+ ProductCarousel client),
    │                         Catalogue, HowWeSupply, Brands, Commitments (client tabs),
    │                         Delivery, Projects, WhyUs, Clients, Quote (+ QuoteForm client),
@@ -152,7 +152,7 @@ QuoteForm (client)  ──useActionState(submitQuote)──▶  app/actions/quot
 
 ## 8. Content model
 
-`src/content/home.ts` exports one typed object per section (`topStrip`, `nav`, `hero`, `about`, `stats`, `coreProducts`, `catalogue`, `supply`, `brands`, `commitments`, `delivery`, `projects`, `whyUs`, `clients`, `quote`, `faqs`, `cta`, `footer`). Icons are referenced by name (`icon: "blocks"`) and resolved in `icons.tsx`. This keeps a later move to a CMS or to an Arabic dictionary to a data change.
+`src/content/home.ts` exports one typed object per section (`topBar`, `nav`, `hero`, `about`, `stats`, `coreProducts`, `catalogue`, `supply`, `brands`, `commitments`, `delivery`, `projects`, `whyUs`, `clients`, `quote`, `faqs`, `cta`, `footer`). Icons are referenced by name (`icon: "blocks"`) and resolved in `icons.tsx`. This keeps a later move to a CMS or to an Arabic dictionary to a data change.
 
 ## 9. Images
 

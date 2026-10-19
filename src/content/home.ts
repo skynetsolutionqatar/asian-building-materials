@@ -18,8 +18,9 @@ export const contact = {
   hours: "Sat–Thu [7:00 – 19:00]",
 };
 
-export const topStrip = {
-  text: `Showroom & warehouse: ${contact.addressLine} · ${contact.hours}`,
+export const topBar = {
+  address: contact.addressLine,
+  hours: contact.hours,
 };
 
 export const nav = {
@@ -28,11 +29,11 @@ export const nav = {
     { label: "About us", href: "#about" },
     { label: "Products", href: "#products" },
     { label: "Brands", href: "#brands" },
-    { label: "Wholesale & projects", href: "#supply" },
-    { label: "Projects", href: "#projects" },
-    { label: "Contact us", href: "#contact" },
+    { label: "Wholesale", href: "#supply" },
+    { label: "Contact", href: "#contact" },
   ],
-  cta: { label: "Get a price quote", href: "#quote" },
+  call: { label: "Call sales" },
+  cta: { label: "Get a quote", href: "#quote" },
 };
 
 export const hero = {
@@ -240,9 +241,10 @@ export const delivery = {
     { icon: "truck", title: "Delivery to site", description: "Orders confirmed before [12:00] are dispatched the same day within Doha." },
     { icon: "mapPin", title: "Nationwide coverage", description: "Scheduled deliveries to Al Khor, Mesaieed, Ras Laffan and outlying areas." },
   ] as Array<{ icon: IconName; title: string; description: string }>,
+  // Satellite strip removed from the page for now (kept for a possible return).
   image: {
-    label: "Image placeholder: satellite view of the Qatar peninsula at night",
-    caption: "[Wide image — satellite view of the Qatar peninsula at night, city lights glowing]",
+    src: "/satellite.jpg",
+    alt: "Satellite view of the Qatar peninsula at night, with Doha and the highways lit up",
   },
 };
 
@@ -251,10 +253,10 @@ export const projects = {
   title: ["Our materials in", { br: true }, "Qatar's buildings"] as Rich,
   cta: { label: "View all projects", href: "#" },
   items: [
-    { tag: "Commercial · Lusail · [materials supplied]", name: "[Project name]", href: "#" },
-    { tag: "Residential · Al Wakrah · [materials supplied]", name: "[Project name]", href: "#" },
-    { tag: "Villa compound · Al Rayyan · [materials supplied]", name: "[Project name]", href: "#" },
-    { tag: "Fit-out · Doha · [materials supplied]", name: "[Project name]", href: "#" },
+    { tag: "Commercial · Lusail · [materials supplied]", name: "[Project name]", href: "#", image: "/projects/1.jpg", alt: "High-rise under construction with cranes, and pallets of blocks, pipes and rebar stacked in the site yard" },
+    { tag: "Residential · Al Wakrah · [materials supplied]", name: "[Project name]", href: "#", image: "/projects/2.jpg", alt: "Row of houses under construction, with bundles of pipes and concrete blocks laid out on the sand in front" },
+    { tag: "Villa compound · Al Rayyan · [materials supplied]", name: "[Project name]", href: "#", image: "/projects/3.jpg", alt: "Aerial view of a villa compound being built, with stacks of pipes and materials along the site road" },
+    { tag: "Fit-out · Doha · [materials supplied]", name: "[Project name]", href: "#", image: "/projects/4.jpg", alt: "Office floor being fitted out, with glass partitions, ceiling grid, and boxes of paint and fittings on pallets" },
   ],
 };
 
@@ -274,7 +276,16 @@ export const whyUs = {
 export const clients = {
   eyebrow: "Our customers",
   title: ["Trusted by contractors", { br: true }, "and resellers in Qatar"] as Rich,
-  items: Array.from({ length: 6 }, () => "[Customer logo]"),
+  // DUMMY LOGOS — fictional companies made for layout only (public/clients/).
+  // Replace with real customer logos (with their permission) before launch.
+  items: [
+    { name: "Corvane Contracting", logo: "/clients/corvane.svg" },
+    { name: "Saltmere Builders", logo: "/clients/saltmere.svg" },
+    { name: "Duneway Construction", logo: "/clients/duneway.svg" },
+    { name: "Ironleaf Contracting", logo: "/clients/ironleaf.svg" },
+    { name: "Brightfold Trading", logo: "/clients/brightfold.svg" },
+    { name: "Tessaro Fit-out", logo: "/clients/tessaro.svg" },
+  ],
 };
 
 export const quote = {
