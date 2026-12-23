@@ -44,7 +44,7 @@ Update this at the end of every work session: move items, add the date, note dec
 - [x] "How we supply" cards use real photos from `public/supply/` (1 wholesale, 2 project, 3 import)
 - [x] Centred eyebrow fix (`Eyebrow center` prop) for "What we trade" / "Brands we trade"
 
-- [x] Brands section shows 12 **dummy, fictional** brand logos (`public/brands/*.svg`) — replace with the client's real partner logos (with permission) before launch. Real third-party logos were deliberately not used: the section claims ABM trades these brands.
+- [x] Brands section shows 12 **dummy, fictional** brand logos (`public/brands/*.svg`) — replace with the client's real partner logos (with permission) before launch. Real third-party logos were deliberately not used: the section claims SkyBuild trades these brands.
 
 - [x] Synced to design system **v4** + updated V1 artboard: Creato Display stack (Onest stand-in, now incl. 700), Jaab type scale with no letter-spacing, 1200px container, 80px sections, 16px card radius, 50px buttons, new eyebrow spec, outlined accent eyebrows, white 18px footer headings
 
@@ -55,6 +55,8 @@ Update this at the end of every work session: move items, add the date, note dec
 - [x] Projects cards use photos from `public/projects/` (1 commercial tower, 2 houses, 3 villa compound, 4 office fit-out). Project names and materials are still placeholders
 
 - [x] "Our customers" shows 6 **dummy, fictional** customer logos (`public/clients/*.svg`) — replace with real customer logos (with permission) before launch
+
+- [x] Rebranded to **SkyBuild** (2026-12-23): new SVG logo (`public/brand/`), favicon, tower motif, name in all copy, metadata and JSON-LD
 
 ## Next
 

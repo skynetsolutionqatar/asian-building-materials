@@ -13,11 +13,11 @@ export function Logo({
   priority?: boolean;
   className?: string;
 }) {
-  const width = Math.round((384 / 78) * height);
+  const width = Math.round((331 / 78) * height);
   return (
     <Image
-      src={variant === "white" ? "/brand/abm-logo-white.png" : "/brand/abm-logo.png"}
-      alt="Asian Building Materials Co. W.L.L"
+      src={variant === "white" ? "/brand/skybuild-logo-white.svg" : "/brand/skybuild-logo.svg"}
+      alt="SkyBuild"
       width={width}
       height={height}
       priority={priority}

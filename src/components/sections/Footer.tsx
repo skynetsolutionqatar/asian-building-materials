@@ -27,7 +27,7 @@ export function Footer() {
 
         <div className="flex flex-wrap gap-10">
           <div className="flex flex-[1.4_1_280px] flex-col gap-[18px]">
-            <Logo variant="white" height={56} />
+            <Logo variant="white" height={56} className="self-start" />
             <span className="max-w-[320px]">{footer.blurb}</span>
             <span lang="ar" dir="rtl" className="self-start font-arabic text-on-deep">
               {footer.arabicName}

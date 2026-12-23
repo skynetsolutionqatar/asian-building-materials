@@ -1,6 +1,6 @@
 # ARCHITECTURE.md
 
-How the Asian Building Materials site is put together. What to build is in `SPECS.md`; how it looks is in `DESIGN.md`.
+How the SkyBuild site is put together. What to build is in `SPECS.md`; how it looks is in `DESIGN.md`.
 
 ## 1. Stack
 
@@ -21,7 +21,7 @@ How the Asian Building Materials site is put together. What to build is in `SPEC
 ├─ AGENTS.md  CLAUDE.md  SPECS.md  DESIGN.md  ARCHITECTURE.md  PROGRESS.md
 ├─ next.config.ts          Turbopack + Tailwind loader, cacheComponents
 ├─ public/
-│  └─ brand/               abm-logo.png, abm-logo-white.png (from the design system)
+│  └─ brand/               skybuild-logo.svg, skybuild-logo-white.svg
 └─ src/
    ├─ app/
    │  ├─ layout.tsx        <html>, Onest font, metadata, <SmoothScroll>

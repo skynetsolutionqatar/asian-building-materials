@@ -91,7 +91,7 @@ export function Hero() {
     <section
       ref={root}
       aria-roledescription="carousel"
-      aria-label="Asian Building Materials"
+      aria-label="SkyBuild"
       className="relative overflow-hidden text-on-deep"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}

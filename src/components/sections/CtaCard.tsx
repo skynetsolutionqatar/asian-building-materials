@@ -1,5 +1,5 @@
 import { cta } from "@/content/home";
-import { ArchMotif } from "@/components/icons";
+import { TowerMotif } from "@/components/icons";
 import { Button } from "@/components/ui/Button";
 import { RichText } from "@/components/ui/SectionHeader";
 import { Parallax } from "@/components/motion/Parallax";
@@ -14,7 +14,7 @@ export function CtaCard() {
           className="relative flex flex-wrap items-center justify-between gap-8 overflow-hidden rounded-lg bg-surface-brand p-8 text-on-brand sm:p-12"
         >
           <Parallax amount={24} className="pointer-events-none absolute -top-[30px] left-[42%] opacity-35">
-            <ArchMotif className="h-[276px] w-[230px] text-white" />
+            <TowerMotif className="h-[276px] w-[230px] text-white" />
           </Parallax>
           <h2
             id="cta-title"

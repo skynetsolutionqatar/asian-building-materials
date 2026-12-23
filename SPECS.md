@@ -2,7 +2,7 @@
 
 ## 1. Goal
 
-A fast, accessible, production-ready homepage for Asian Building Materials Co. W.L.L that turns visiting contractors, traders, developers and homeowners into **quote requests** (form, phone, WhatsApp). It reproduces **Homepage — V1 (corporate, dark sections)** from Claude Design, with calm GSAP motion and Lenis smooth scroll.
+A fast, accessible, production-ready homepage for SkyBuild that turns visiting contractors, traders, developers and homeowners into **quote requests** (form, phone, WhatsApp). It reproduces **Homepage — V1 (corporate, dark sections)** from Claude Design, with calm GSAP motion and Lenis smooth scroll.
 
 ## 2. Scope
 
@@ -81,7 +81,7 @@ See `DESIGN.md` §9. Acceptance: no animation runs when the OS asks for reduced 
 
 - **Performance**: LCP < 2.5s on 4G mobile; CLS < 0.05; JS for the homepage kept small (GSAP + Lenis ≈ 45 kB gz is the budget for motion).
 - **Accessibility**: WCAG 2.2 AA; contrast rules from `DESIGN.md` §3; keyboard reachable everything; skip link "Skip to content"; landmarks (`header`, `nav`, `main`, `footer`); each section headed by an `h2`.
-- **SEO**: `<title>` "Asian Building Materials — Building materials trading in Qatar"; meta description from the hero intro; OG image (logo on white, 1200×630); canonical `/`; `LocalBusiness` JSON-LD with placeholders.
+- **SEO**: `<title>` "SkyBuild — Building materials trading in Qatar"; meta description from the hero intro; OG image (logo on white, 1200×630); canonical `/`; `LocalBusiness` JSON-LD with placeholders.
 - **Browsers**: last 2 versions of Chrome, Safari (iOS 16+), Firefox, Edge.
 
 ## 8. Placeholders to replace before launch

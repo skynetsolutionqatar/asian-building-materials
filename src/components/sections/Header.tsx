@@ -104,7 +104,7 @@ export function Header() {
           scrolled ? "py-3" : "py-3.5 sm:py-[18px]",
         )}
       >
-        <Link href="#top" aria-label="Asian Building Materials — home" className="block shrink-0">
+        <Link href="#top" aria-label="SkyBuild — home" className="block shrink-0">
           <Logo variant="white" height={46} priority className="max-sm:h-9!" />
         </Link>
 

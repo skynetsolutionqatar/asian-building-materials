@@ -8,9 +8,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
-# Asian Building Materials — agent guide
+# SkyBuild — agent guide
 
-Marketing website for **Asian Building Materials Co. W.L.L**, a building-materials trading company in Doha, Qatar. The first deliverable is the homepage, built from **Homepage — V1 (corporate, dark sections)** in Claude Design.
+Marketing website for **SkyBuild**, a building-materials trading company in Doha, Qatar. The first deliverable is the homepage, built from **Homepage — V1 (corporate, dark sections)** in Claude Design.
 
 ## Read before working
 

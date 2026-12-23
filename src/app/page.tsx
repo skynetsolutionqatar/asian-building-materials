@@ -20,8 +20,8 @@ import { contact, hero } from "@/content/home";
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "HomeAndConstructionBusiness",
-  name: "Asian Building Materials Co. W.L.L",
-  alternateName: "مواد البناء الآسيوية",
+  name: "SkyBuild",
+  alternateName: "سكاي بيلد",
   description: hero.intro,
   areaServed: "Qatar",
   address: {

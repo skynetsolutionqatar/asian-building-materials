@@ -68,7 +68,7 @@ export const about = {
     "A Qatar trading house for building materials — connecting trusted manufacturers with ",
     { em: "the people who build." },
   ] as Rich,
-  body: "Since [year], Asian Building Materials Co. W.L.L has imported and distributed construction, finishing and MEP materials in Qatar. We hold ready stock at our Doha warehouse, sell wholesale to contractors and resellers, serve walk-in customers at our showroom, and source special items on request.",
+  body: "Since [year], SkyBuild has imported and distributed construction, finishing and MEP materials in Qatar. We hold ready stock at our Doha warehouse, sell wholesale to contractors and resellers, serve walk-in customers at our showroom, and source special items on request.",
   cta: { label: "Read our profile", href: "#" },
   // DUMMY NUMBERS — replace with the client's real figures before launch.
   stats: [
@@ -219,13 +219,13 @@ export const commitments = {
     {
       id: "team",
       label: "To our team",
-      summary: "[One line on how ABM treats its people.]",
+      summary: "[One line on how SkyBuild treats its people.]",
       detail: "[Two or three sentences from the client on training, safety and fair treatment of staff.]",
     },
     {
       id: "suppliers",
       label: "To our suppliers",
-      summary: "[One line on how ABM works with manufacturers.]",
+      summary: "[One line on how SkyBuild works with manufacturers.]",
       detail: "[Two or three sentences from the client on fair dealing, payment terms and representing brands properly.]",
     },
   ],
@@ -340,7 +340,7 @@ export const footer = {
   primary: { label: "View products", href: "#products" },
   secondary: { label: "Contact sales", href: "#contact" },
   blurb: "Importers, wholesalers and retailers of construction, finishing and MEP materials in Qatar.",
-  arabicName: "مواد البناء الآسيوية",
+  arabicName: "سكاي بيلد",
   columns: [
     {
       title: "Company",
@@ -363,7 +363,7 @@ export const footer = {
       ],
     },
   ],
-  legal: "© 2026 Asian Building Materials Co. W.L.L. All rights reserved. CR No. [XXXXX]",
+  legal: "© 2026 SkyBuild. All rights reserved. CR No. [XXXXX]",
   socials: [
     { label: "Facebook", href: "#" },
     { label: "Instagram", href: "#" },

@@ -1,10 +1,10 @@
-# DESIGN.md — Asian Building Materials
+# DESIGN.md — SkyBuild
 
 Built from the Claude Design system **"Asian Building Materials" v3** (https://claude.ai/artifact/68NvGhtdwrWyz2e9AoFoAc) and the canvas artboard **Homepage — V1 (corporate, dark sections)** (https://claude.ai/artifact/AwgySR4MBqLuDT6X3aL9jf → `project/Main.dc.html`). If this file and the design disagree, the design wins; fix this file. Last synced with design system **v4** (2026-10-18).
 
 ## 1. Brand in one paragraph
 
-Asian Building Materials Co. W.L.L supplies contractors, developers, traders and homeowners across Qatar with construction, finishing and MEP materials. The site should feel like a **dependable corporate supplier: calm, clear, confident**, carried by the logo's two colours, **orange #F37F39** and **charcoal #231F20**. Layout language follows the client's reference, jaabservices.com: full-width feature sections with darker cards on them, a grey card grid for categories, outlined pill labels with a dot, small rounded buttons with an arrow, a statement-style about block with a stats timeline, rounded FAQ rows on a tinted band, and a dark footer with a large tagline.
+SkyBuild supplies contractors, developers, traders and homeowners across Qatar with construction, finishing and MEP materials. The site should feel like a **dependable corporate supplier: calm, clear, confident**, carried by the logo's two colours, **orange #F37F39** and **charcoal #231F20**. Layout language follows the client's reference, jaabservices.com: full-width feature sections with darker cards on them, a grey card grid for categories, outlined pill labels with a dot, small rounded buttons with an arrow, a statement-style about block with a stats timeline, rounded FAQ rows on a tinted band, and a dark footer with a large tagline.
 
 ## 2. Voice
 
@@ -162,7 +162,7 @@ Principle: motion confirms structure; it never decorates. Everything respects `p
 
 ## 10. Photography (to brief the client)
 
-Real Qatar sites, the ABM yard and fleet: daylight, high contrast, people in PPE. Needed for V1: 3 hero slides (warehouse, forklift loading, delivery), 3 product lines (cement bags, rebar/steel, membranes/chemicals), 3 supply modes (pallets on trailer, site delivery, containers at Hamad Port), satellite night view of Qatar, 4 project photos, 12 brand logos, 6 customer logos.
+Real Qatar sites, the SkyBuild yard and fleet: daylight, high contrast, people in PPE. Needed for V1: 3 hero slides (warehouse, forklift loading, delivery), 3 product lines (cement bags, rebar/steel, membranes/chemicals), 3 supply modes (pallets on trailer, site delivery, containers at Hamad Port), satellite night view of Qatar, 4 project photos, 12 brand logos, 6 customer logos.
 
 ## 11. Known gaps in the design source
 
