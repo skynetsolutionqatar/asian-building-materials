@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Icon, ChevronLeft, ChevronRight, type IconName } from "@/components/icons";
@@ -99,7 +100,7 @@ export function ProductCarousel({ items }: { items: Product[] }) {
               {p.image.src ? (
                 <div className="relative h-[200px] overflow-hidden rounded-sm">
                   <Image
-                    src={p.image.src}
+                    src={asset(p.image.src)}
                     alt={p.image.label}
                     fill
                     sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 85vw"

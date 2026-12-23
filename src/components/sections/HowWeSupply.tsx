@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import Link from "next/link";
 import { supply } from "@/content/home";
 import { ArrowUpRightSmall } from "@/components/icons";
@@ -49,7 +50,7 @@ export function HowWeSupply() {
               {"src" in s.image && s.image.src ? (
                 <div className="clip-diagonal relative h-[170px] overflow-hidden rounded-sm">
                   <Image
-                    src={s.image.src}
+                    src={asset(s.image.src)}
                     alt={s.image.label}
                     fill
                     sizes="(min-width: 1180px) 260px, (min-width: 640px) 33vw, 90vw"

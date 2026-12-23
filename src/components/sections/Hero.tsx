@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { hero } from "@/content/home";
 import { Button } from "@/components/ui/Button";
@@ -108,7 +109,7 @@ export function Hero() {
           >
             {"image" in s && s.image ? (
               <Image
-                src={s.image}
+                src={asset(s.image)}
                 alt={s.label}
                 fill
                 priority={i === 0}

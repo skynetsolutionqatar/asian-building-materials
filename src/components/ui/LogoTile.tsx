@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import { cn } from "@/lib/cn";
 
 /** Bordered tile for partner/customer logos. Shows the name as a placeholder until a logo exists. */
@@ -12,7 +13,7 @@ export function LogoTile({ name, logo, size = "lg" }: { name: string; logo?: str
     >
       {logo ? (
         <Image
-          src={logo}
+          src={asset(logo)}
           alt={name}
           width={220}
           height={60}

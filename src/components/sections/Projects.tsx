@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import Link from "next/link";
 import { projects } from "@/content/home";
 import { Button } from "@/components/ui/Button";
@@ -23,7 +24,7 @@ export function Projects() {
             <Link key={i} href={p.href} className="group flex flex-col gap-3.5 text-ink no-underline">
               <div className="relative h-[300px] overflow-hidden rounded-md">
                 <Image
-                  src={p.image}
+                  src={asset(p.image)}
                   alt={p.alt}
                   fill
                   sizes="(min-width: 1200px) 285px, (min-width: 640px) 50vw, 100vw"

@@ -58,8 +58,13 @@ Update this at the end of every work session: move items, add the date, note dec
 
 - [x] Rebranded to **SkyBuild** (2026-12-23): new SVG logo (`public/brand/`), favicon, tower motif, name in all copy, metadata and JSON-LD
 
+- [x] GitHub Pages setup (2026-12-23): `basePath` from `NEXT_PUBLIC_BASE_PATH`, `asset()` helper (`src/lib/asset.ts`) for every `public/` image, deploy workflow in `.github/workflows/deploy.yml`. Not pushed or deployed yet
+
 ## Next
 
+- [ ] Enable Pages in the repo settings (Source: GitHub Actions), then push
+- [ ] Quote form sends nothing in the static export (it only simulates success) — connect a form service or WhatsApp before launch
+- [ ] Upgrade Next.js 16.4.2 to 16.5.3 or later (moderate advisories)
 - [ ] Visual review in a browser vs the V1 artboard at 1440 / 1024 / 768 / 375
 - [ ] Keyboard + screen-reader pass (header drawer, hero bars, tabs, FAQ, form)
 - [ ] Reduced-motion pass; Lighthouse on the production build

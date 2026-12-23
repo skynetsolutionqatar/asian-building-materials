@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import { cn } from "@/lib/cn";
 
 /** Company lockup. `white` for charcoal grounds; full colour for white/light grounds only. */
@@ -16,7 +17,7 @@ export function Logo({
   const width = Math.round((331 / 78) * height);
   return (
     <Image
-      src={variant === "white" ? "/brand/skybuild-logo-white.svg" : "/brand/skybuild-logo.svg"}
+      src={asset(variant === "white" ? "/brand/skybuild-logo-white.svg" : "/brand/skybuild-logo.svg")}
       alt="SkyBuild"
       width={width}
       height={height}
